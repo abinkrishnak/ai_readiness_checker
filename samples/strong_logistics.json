@@ -1,0 +1,94 @@
+{
+  "profile": {
+    "company": "Demo Logistics (fictional)",
+    "industry": "Logistics",
+    "countries": "Singapore",
+    "use_case": "Forecasts daily parcel volume for planning",
+    "data_flow": "Shipment counts -> in-house model -> planning dashboard",
+    "personal_data": false,
+    "sensitive_data": false,
+    "affects_people": false
+  },
+  "answers": {
+    "Q01": {
+      "answer": "Yes",
+      "evidence": "Policy document (dummy)"
+    },
+    "Q02": {
+      "answer": "Yes",
+      "evidence": "Owner list or role description (dummy)"
+    },
+    "Q03": {
+      "answer": "Yes",
+      "evidence": "Reporting channel (dummy)"
+    },
+    "Q04": {
+      "answer": "Yes",
+      "evidence": "AI inventory (dummy)"
+    },
+    "Q05": {
+      "answer": "Yes",
+      "evidence": "Risk register (dummy)"
+    },
+    "Q06": {
+      "answer": "Yes",
+      "evidence": "Impact assessment (dummy)"
+    },
+    "Q07": {
+      "answer": "Yes",
+      "evidence": "Data source record (dummy)"
+    },
+    "Q08": {
+      "answer": "Yes",
+      "evidence": "Data quality checks (dummy)"
+    },
+    "Q09": {
+      "answer": "Yes",
+      "evidence": "Access list or role settings (dummy)"
+    },
+    "Q10": {
+      "answer": "Yes",
+      "evidence": "Test plan and results (dummy)"
+    },
+    "Q11": {
+      "answer": "Yes",
+      "evidence": "Monitoring report or alerts (dummy)"
+    },
+    "Q12": {
+      "answer": "Yes",
+      "evidence": "Sample log (dummy)"
+    },
+    "Q13": {
+      "answer": "Yes",
+      "evidence": "Change record (dummy)"
+    },
+    "Q14": {
+      "answer": "Yes",
+      "evidence": "Screen text or notice (dummy)"
+    },
+    "Q15": {
+      "answer": "Yes",
+      "evidence": "Incident plan (dummy)"
+    },
+    "Q16": {
+      "answer": "Yes",
+      "evidence": "Approval step or log (dummy)"
+    },
+    "Q17": {
+      "answer": "Yes",
+      "evidence": "Acceptable use statement (dummy)"
+    },
+    "Q18": {
+      "answer": "Yes",
+      "evidence": "Vendor review (dummy)"
+    },
+    "Q19": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q20": {
+      "answer": "Partly",
+      "evidence": ""
+    }
+  }
+}

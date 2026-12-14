@@ -1,0 +1,94 @@
+{
+  "profile": {
+    "company": "Demo Clinic (fictional)",
+    "industry": "Healthcare",
+    "countries": "Singapore",
+    "use_case": "AI assistant that suggests and books outpatient slots",
+    "data_flow": "Referral form -> clinic database -> hosted LLM API -> booking system",
+    "personal_data": true,
+    "sensitive_data": true,
+    "affects_people": true
+  },
+  "answers": {
+    "Q01": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q02": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q03": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q04": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q05": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q06": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q07": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q08": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q09": {
+      "answer": "Yes",
+      "evidence": "Access list or role settings (dummy)"
+    },
+    "Q10": {
+      "answer": "Yes",
+      "evidence": ""
+    },
+    "Q11": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q12": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q13": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q14": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q15": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q16": {
+      "answer": "Yes",
+      "evidence": "Approval step or log (dummy)"
+    },
+    "Q17": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q18": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q19": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q20": {
+      "answer": "No",
+      "evidence": ""
+    }
+  }
+}

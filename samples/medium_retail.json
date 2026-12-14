@@ -1,0 +1,94 @@
+{
+  "profile": {
+    "company": "Demo Retail (fictional)",
+    "industry": "Retail",
+    "countries": "Singapore, India",
+    "use_case": "Support assistant that drafts replies for staff",
+    "data_flow": "Support ticket -> policy search -> hosted LLM API -> staff review",
+    "personal_data": true,
+    "sensitive_data": false,
+    "affects_people": true
+  },
+  "answers": {
+    "Q01": {
+      "answer": "Yes",
+      "evidence": "Policy document (dummy)"
+    },
+    "Q02": {
+      "answer": "Yes",
+      "evidence": "Owner list or role description (dummy)"
+    },
+    "Q03": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q04": {
+      "answer": "Yes",
+      "evidence": ""
+    },
+    "Q05": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q06": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q07": {
+      "answer": "Yes",
+      "evidence": "Data source record (dummy)"
+    },
+    "Q08": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q09": {
+      "answer": "Yes",
+      "evidence": "Access list or role settings (dummy)"
+    },
+    "Q10": {
+      "answer": "Yes",
+      "evidence": "Test plan and results (dummy)"
+    },
+    "Q11": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q12": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q13": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q14": {
+      "answer": "Yes",
+      "evidence": ""
+    },
+    "Q15": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q16": {
+      "answer": "Yes",
+      "evidence": "Approval step or log (dummy)"
+    },
+    "Q17": {
+      "answer": "Yes",
+      "evidence": "Acceptable use statement (dummy)"
+    },
+    "Q18": {
+      "answer": "Partly",
+      "evidence": ""
+    },
+    "Q19": {
+      "answer": "No",
+      "evidence": ""
+    },
+    "Q20": {
+      "answer": "No",
+      "evidence": ""
+    }
+  }
+}
