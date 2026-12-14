@@ -1,0 +1,15 @@
+Made-up example. Copy each part into its box.
+
+--- AI policy ---
+This AI policy sets the rules for using AI in our clinic.
+Staff must tell patients when AI is used.
+Patient information must be kept private.
+
+--- Team roles ---
+The Operations Manager is responsible for the booking AI.
+The front desk team handles patient questions.
+
+--- Booking AI note ---
+The booking AI suggests appointment times to patients.
+Staff confirm each booking before it is final.
+The booking AI has not been tested yet.
